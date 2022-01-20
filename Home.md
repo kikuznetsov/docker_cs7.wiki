@@ -16,7 +16,7 @@ The container should appear at the Tab "Container Registry" of Google Cloud
 
 4/ To run the uploaded container you need to go to the Tab "Container Registry" of Google Cloud, 
  - find the uploaded image and click Deploy.
- - Click deploy to GCE
+ - Click deploy to GKE (Google Kubernetis Engine)
  - configure VM instance: choose type of instance (E2, C2 etc) and provide a tag to the uploaded image 
 
 5/ To use the uploaded container from the shell of Google Cloud: 
