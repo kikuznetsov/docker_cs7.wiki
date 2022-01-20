@@ -3,6 +3,7 @@ Welcome to the docker_cs7 wiki!
 Here is some helpful command:
 1/ To build/update an image from the Dockerfile for further uploading it into the Google Cloud; 
 We assume that Dockerfile is placed at PATH; Also we assume that we have a project on Google CLoud called PROJ_NAME
+
 $ docker build -t gcr.io/<PROJ_NAME>/cs7.1 <PATH>
 
 2/ To run a command for some container:
