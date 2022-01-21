@@ -7,10 +7,13 @@ We assume that Dockerfile is placed at PATH; Also we assume that we have a proje
 $ docker build -t gcr.io/<PROJ_NAME>/cs7.1 <PATH>
 
 2/ To run a command for some container:
+
 $ docker run -it gcr.io/<PROJ_NAME>/cs7.1 /bin/bash
 
-3/ To upload a container to google cloud: 
+3/ To upload a container to google cloud:
+ 
 $ gcloud auth login
+
 $ gcloud docker  -- push gcr.io/<PROJ_NAME>/cs7.1
 The container should appear at the Tab "Container Registry" of Google Cloud
 
